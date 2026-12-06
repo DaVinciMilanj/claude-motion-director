@@ -1,0 +1,10 @@
+{
+  "name": "motion-director",
+  "version": "1.0.0",
+  "description": "Code-driven motion graphics for Reels, TikTok and Shorts: Remotion + GSAP + shaders + physics + FFmpeg, voiceover-synced, reference-matched, frame-reviewed.",
+  "author": { "name": "DaVinciMilanj" },
+  "homepage": "https://github.com/DaVinciMilanj/claude-motion-director",
+  "repository": "https://github.com/DaVinciMilanj/claude-motion-director",
+  "license": "MIT",
+  "keywords": ["motion-graphics", "remotion", "gsap", "video", "reels", "shaders", "animation", "claude-code", "skill"]
+}

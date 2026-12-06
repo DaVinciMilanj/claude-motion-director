@@ -1,0 +1,11 @@
+{
+  "name": "motion-director",
+  "owner": { "name": "DaVinciMilanj" },
+  "plugins": [
+    {
+      "name": "motion-director",
+      "source": "./",
+      "description": "Code-driven motion graphics for Reels, TikTok and Shorts with Remotion, GSAP, GLSL, PixiJS, p5, cannon-es and FFmpeg."
+    }
+  ]
+}
